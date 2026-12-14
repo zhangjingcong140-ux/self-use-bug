@@ -1,6 +1,12 @@
 import streamlit as st
 import requests
 
+PASSWORD = "88888888"
+
+pwd = st.text_input("请输入访问密码", type="password")
+if pwd != PASSWORD:
+    st.stop()
+
 API_URL = "https://api.z6.net.cn/"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
